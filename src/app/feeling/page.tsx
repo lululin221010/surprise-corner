@@ -8,7 +8,7 @@ import ShareButtons from '@/components/ShareButtons'
 const StarCanvas = dynamic(() => import('@/components/StarCanvas'), { ssr: false })
 
 // ─────────────────────────────────────────────────────────────────
-// 36 本書
+// 35 本書（《解咒》改寫中暫時拿掉）
 // soul=S1 taiwan=S2 curse=S3 death=S4 collective=S5 science=S6
 // ─────────────────────────────────────────────────────────────────
 const BOOKS = [
@@ -31,7 +31,6 @@ const BOOKS = [
   { s:3, v:3, title:'世界怎麼詛咒人',           trial:'/that-feeling-3-vol3-trial.html' },
   { s:3, v:4, title:'家族的咒',                 trial:'/that-feeling-3-vol4-trial.html' },
   { s:3, v:5, title:'詛咒怎麼殺人',             trial:'/that-feeling-3-vol5-trial.html' },
-  { s:3, v:6, title:'解咒',                     trial:'/that-feeling-3-vol6-trial.html' },
 
   { s:4, v:1, title:'你為什麼怕死',             trial:'/that-feeling-4-vol1-trial.html' },
   { s:4, v:2, title:'瀕死之後',                 trial:'/that-feeling-4-vol2-trial.html' },
@@ -73,7 +72,7 @@ const SERIES: Record<number, { name:string; tagline:string; emoji:string; color:
 }
 
 // ─────────────────────────────────────────────────────────────────
-// 本週新感覺（依週次自動從 36 本輪選 3 本，不用手動維護）
+// 本週新感覺（依週次自動從 35 本輪選 3 本，不用手動維護）
 // ─────────────────────────────────────────────────────────────────
 function getThisWeek() {
   const start = new Date(new Date().getFullYear(), 0, 1)
@@ -255,14 +254,14 @@ export default function FeelingPage() {
           </h1>
 
           <p style={{ margin:'0 auto 8px', maxWidth:520, fontSize:'clamp(0.88rem,2vw,1rem)', color:'#c4b5fd', lineHeight:1.7 }}>
-            36 個靈異故事 · 測驗 · 塔羅 · 運勢 · 遊戲 · 快訊……
+            35 個靈異故事 · 測驗 · 塔羅 · 運勢 · 遊戲 · 快訊……
           </p>
           <p style={{ margin:'0 auto 20px', maxWidth:380, fontSize:'0.8rem', color:'#9ca3af', lineHeight:1.65 }}>
             這裡有很多角落，等你慢慢探索
           </p>
 
           <p style={{ margin:'0 auto 24px', fontSize:'0.79rem', color:'#c4b5fd', background:'rgba(124,58,237,0.18)', display:'inline-block', padding:'5px 18px', borderRadius:18, border:'1px solid rgba(167,139,250,0.3)' }}>
-            🎁 36 本完整免費閱讀
+            🎁 35 本完整免費閱讀
           </p>
 
           <a href="#tf-series" style={{
@@ -299,11 +298,11 @@ export default function FeelingPage() {
           </div>
         </section>
 
-        {/* ══ 那個感覺 36 本（手風琴）═══════════════════════════ */}
+        {/* ══ 那個感覺 35 本（手風琴）═══════════════════════════ */}
         <section id="tf-series" style={{ marginTop:38 }}>
           <div style={{ marginBottom:16 }}>
             <p style={{ margin:'0 0 3px', fontSize:'0.68rem', letterSpacing:'0.35em', color:'#b08040', fontWeight:700 }}>■ 那個感覺 系列</p>
-            <p style={{ margin:'0 0 8px', color:'#8a6030', fontSize:'0.82rem' }}>6 大系列 · 36 冊，點系列標題展開，點書名直接進入</p>
+            <p style={{ margin:'0 0 8px', color:'#8a6030', fontSize:'0.82rem' }}>6 大系列 · 35 冊，點系列標題展開，點書名直接進入</p>
             <a href="/daodu.html" style={{ display:'inline-block', fontSize:'0.76rem', color:'#7c3aed', background:'rgba(124,58,237,0.08)', border:'1px solid rgba(124,58,237,0.25)', borderRadius:14, padding:'4px 12px', textDecoration:'none', fontWeight:600 }}>
               📖 還沒決定從哪本開始？先看六大世界導讀 →
             </a>
